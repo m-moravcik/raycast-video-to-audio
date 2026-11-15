@@ -60,4 +60,4 @@ npm run build  # compile the Raycast extension
 
 MIT. See [LICENSE](LICENSE). Raycast and ffmpeg are separate dependencies with their own licenses.
 
-Built by [Michal Moravčík](https://github.com/m-moravcik). [More projects](https://web.pexelo.com/portfolio).
+Built by [Michal Moravčík](https://github.com/m-moravcik). [More projects](https://build.pexelo.com/portfolio).
