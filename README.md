@@ -15,7 +15,7 @@ Extract audio from a video without opening an editor. Select a file in Finder, r
 
 ## Install from source
 
-You need macOS, [Raycast](https://www.raycast.com/), Node.js with npm, and [ffmpeg](https://ffmpeg.org/). This repository provides a source installation; it does not include a Raycast Store install link.
+You need macOS, [Raycast](https://www.raycast.com/) 2 or later, Node.js with npm, and [ffmpeg](https://ffmpeg.org/). This repository provides a source installation; it does not include a Raycast Store install link.
 
 ```sh
 brew install ffmpeg
